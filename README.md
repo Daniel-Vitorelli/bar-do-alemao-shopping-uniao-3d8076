@@ -1,2 +1,3 @@
-# bar-do-alemao-shopping-uniao-3d8076
-Restaurante alemão em Continental, Osasco - site oficial
+# Bar do Alemão Shopping União
+
+Site gerado com dados publicos do Google Maps. Layout: Restaurante.
